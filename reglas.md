@@ -4,7 +4,7 @@ La ficha de cierre y traspaso (`traspaso.md`) tiene cinco partes: qué cambió, 
 
 Definiciones para la regla 2: **aceptó** quiere decir que hay una línea en `traspaso.md` con el ID del pendiente y el ID de quien lo acepta. **Recibió la ficha** quiere decir que hay una línea en `traspaso.md` con el ID del proyecto y el ID del receptor. Hoy ninguna de esas líneas existe: si nadie las escribe, la regla 2 estricta deja todo en «mantener».
 
-1. Todo proyecto cuya fecha de fin plan ya pasó se cierra este trimestre, antes del 31 de diciembre, tenga o no cosas pendientes.
+1. Todo proyecto cuya fecha de fin plan ya pasó se decide antes del 31 de diciembre. Se cierra solo si cumple las reglas 3, 4 y 5, y la 6 cuando corresponda. Si no las cumple, se mantiene con una fecha de cierre nueva, no posterior al 31 de marzo de 2027, y cada pendiente abierto queda con un responsable y una fecha.
 2. Un proyecto se cierra solo si su ficha está completa: todos los hitos hechos, cada pendiente con un responsable nuevo que lo aceptó, y un receptor que recibió la ficha.
 3. Un proyecto con un pendiente de prioridad alta que no esté cerrado no se cierra, sin excepciones.
 4. El receptor de un proyecto cerrado debe ser una persona activa del área de destino. No puede ser el responsable saliente, ni alguien de licencia, en período de prueba o con salida programada.
